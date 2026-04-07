@@ -1,5 +1,7 @@
 class program{
-public static void main(String []args){
-System.out.println("Hellow World");
+public static void main(String []args)
+{
+system.out.println("Hello world");
 }
 }
+
